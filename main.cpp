@@ -47,12 +47,12 @@ int main() {
   while (!WindowShouldClose()) {
 
     if (!lose) {
-      if (IsKeyDown(KEY_A)) x--;
-      if (IsKeyDown(KEY_D)) x++;
-      if (IsKeyDown(KEY_W)) y--;
-      if (IsKeyDown(KEY_S)) y++;
-      if (IsKeyPressed(KEY_UP)) fpsTarget++;
-      if (IsKeyPressed(KEY_DOWN)) fpsTarget--;
+      if (IsKeyDown(KEY_A) || IsKeyDown(KEY_LEFT)) x--;
+      if (IsKeyDown(KEY_D) || IsKeyDown(KEY_RIGHT)) x++;
+      if (IsKeyDown(KEY_W) || IsKeyDown(KEY_UP)) y--;
+      if (IsKeyDown(KEY_S) || IsKeyDown(KEY_DOWN)) y++;
+      if (IsKeyPressed(KEY_RIGHT_BRACKET)) fpsTarget++;
+      if (IsKeyPressed(KEY_LEFT_BRACKET)) fpsTarget--;
       if (IsKeyPressed(KEY_Q)) break;
 
       if (frameCount % 2 == 0) {
